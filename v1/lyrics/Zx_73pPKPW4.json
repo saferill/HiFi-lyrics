@@ -1,0 +1,21 @@
+{
+  "success": true,
+  "error": null,
+  "data": [
+    {
+      "id": "Zx_73pPKPW4",
+      "videoId": "Zx_73pPKPW4",
+      "songTitle": "Leise Rieselt Der Schnee - Zuckowski & Seine Freunde, Rolf",
+      "artistName": "Rolf Zuckowski",
+      "albumName": "Rolf Zuckowski - In Der Weihnachtsbäckerei (Cd 1/2)",
+      "durationSeconds": 132,
+      "plainLyric": "Leise rieselt der Schnee\nStill und starr ruht der See\nWeihnachtlich glänzet der Wald\nFreue dich, Christkind kommt bald\n\nIn den Herzen wird's warm\nStill schweigt Kummer und Harm\nSorge des Lebens verheilt\nFreue dich, Christkind kommt bald\n\nBald ist heilige Nacht\nChor der Engel erwacht\nHört nur wie lieblich es schallt\nFreue dich, Christkind kommt bald\nFreue dich, Christkind kommt bald",
+      "syncedLyrics": "[00:16.07] Leise rieselt der Schnee\n[00:23.55] Still und starr ruht der See\n[00:31.26] Weihnachtlich glänzet der Wald\n[00:39.00] Freue dich, Christkind kommt bald\n[00:51.17] In den Herzen wird's warm\n[00:58.93] Still schweigt Kummer und Harm\n[01:06.80] Sorge des Lebens verheilt\n[01:14.67] Freue dich, Christkind kommt bald\n[01:22.75] Bald ist heilige Nacht\n[01:30.72] Chor der Engel erwacht\n[01:38.70] Hört nur wie lieblich es schallt\n[01:46.65] Freue dich, Christkind kommt bald\n[01:54.41] Freue dich, Christkind kommt bald\n[02:01.37] ",
+      "richSyncLyrics": null,
+      "trackType": null,
+      "vote": 100,
+      "contributor": "LRCLIB / HiFi Community",
+      "contributorEmail": "lyrics@hifi.org"
+    }
+  ]
+}
