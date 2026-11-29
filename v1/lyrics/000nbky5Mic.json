@@ -1,0 +1,21 @@
+{
+  "success": true,
+  "error": null,
+  "data": [
+    {
+      "id": "000nbky5Mic",
+      "videoId": "000nbky5Mic",
+      "songTitle": "Silver Bells",
+      "artistName": "Dean Martin",
+      "albumName": "Silver Bells",
+      "durationSeconds": 148,
+      "plainLyric": "City sidewalks, busy sidewalks\nDressed in holiday style\nIn the air there's a feeling of Christmas\nChildren laughin', people passin', meeting smile after smile\nAnd on every street corner you hear\nSilver bells (silver bells)\nSilver bells (silver bells)\nIt's Christmas time in the city\nRing-a-ling\n(Ring-a-ling)\nHear them ring\n(Hear them ring)\nSoon it'll be Christmas Day\n(Strings of street lights, even stop lights blink a bright red and green)\nAs the shoppers rush home with their treasures\n(Hear the snow crush, see the kids bunch, this is Santa's big scene)\nAnd above all this bustle you hear\n(Silver bells) silver bells\n(Silver bells) silver bells\nIt's Christmas time in the city\nRing-a-ling\n(Ring-a-ling)\nHear them ring\n(Hear them ring)\nSoon it'll be Christmas day\n(Silver bells, silver bells)\n(Silver, silver bells)",
+      "syncedLyrics": "[00:03.50]City sidewalks, busy sidewalks\n[00:07.99]Dressed in holiday style\n[00:11.24]In the air there's a feeling of Christmas\n[00:18.38]Children laughin', people passin', meeting smile after smile\n[00:26.08]And on every street corner you hear\n[00:35.39]Silver bells (silver bells)\n[00:38.64]Silver bells (silver bells)\n[00:42.28]It's Christmas time in the city\n[00:49.87]Ring-a-ling\n[00:52.07](Ring-a-ling)\n[00:53.51]Hear them ring\n[00:54.96](Hear them ring)\n[00:57.00]Soon it'll be Christmas Day\n[01:11.00](Strings of street lights, even stop lights blink a bright red and green)\n[01:18.98]As the shoppers rush home with their treasures\n[01:26.11](Hear the snow crush, see the kids bunch, this is Santa's big scene)\n[01:34.11]And above all this bustle you hear\n[01:42.06](Silver bells) silver bells\n[01:45.41](Silver bells) silver bells\n[01:49.06]It's Christmas time in the city\n[01:55.90]Ring-a-ling\n[01:58.44](Ring-a-ling)\n[02:00.19]Hear them ring\n[02:02.63](Hear them ring)\n[02:04.08]Soon it'll be Christmas day\n[02:10.00](Silver bells, silver bells)\n[02:13.63](Silver, silver bells)",
+      "richSyncLyrics": null,
+      "trackType": null,
+      "vote": 100,
+      "contributor": "LRCLIB / HiFi Community",
+      "contributorEmail": "lyrics@hifi.org"
+    }
+  ]
+}
