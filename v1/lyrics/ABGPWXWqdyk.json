@@ -1,0 +1,21 @@
+{
+  "success": true,
+  "error": null,
+  "data": [
+    {
+      "id": "ABGPWXWqdyk",
+      "videoId": "ABGPWXWqdyk",
+      "songTitle": "Have Yourself A Merry Little Christmas",
+      "artistName": "Sam Smith",
+      "albumName": "Have Yourself A Merry Little Christmas",
+      "durationSeconds": 171,
+      "plainLyric": "Have yourself a merry little Christmas\nLet your heart be light\nFrom now on your troubles will be out of sight\nHave yourself a merry little Christmas\nMake the Yuletide gay\nFrom now on your troubles will be miles away\nHere we are as in olden days\nHappy golden days of yore\nFaithful friends who are dear to us\nGather near to us once more\nThrough the years we all will be together\nIf the fates allow\nHang a shining star upon the highest place\nSo have yourself a merry little Christmas\nHave yourself a merry little Christmas\nSo have yourself a merry little Christmas now",
+      "syncedLyrics": "[00:00.24]Have yourself a merry little Christmas\n[00:09.50]Let your heart be light\n[00:15.40]From now on\n[00:18.41]Your troubles will be out of sight\n[00:30.02]Have yourself a merry little Christmas\n[00:38.73]Make the Yuletide gay\n[00:44.99]From now on\n[00:47.98]Your troubles will be miles away\n[00:59.97]Here we are as in olden days\n[01:05.05]Happy golden days of yore\n[01:13.50]Faithful friends who I dear to us\n[01:18.73]Gather near to us once more\n[01:27.74]Through the years, we all will be together\n[01:35.26]If the fates allow\n[01:41.49]Hang a shining star upon the highest bough\n[01:54.58]So have yourself a merry little Christmas\n[02:03.30]Have yourself a merry little Christmas\n[02:10.19]So have yourself a merry little Christmas now, ooh",
+      "richSyncLyrics": null,
+      "trackType": null,
+      "vote": 100,
+      "contributor": "LRCLIB / HiFi Community",
+      "contributorEmail": "lyrics@hifi.org"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "success": true,
+  "error": null,
+  "data": [
+    {
+      "id": "pF0sjD7vRrk",
+      "videoId": "pF0sjD7vRrk",
+      "songTitle": "O du fröhliche",
+      "artistName": "Schnabi Schnabel",
+      "albumName": "Kinderliederzug - Die 22 besten deutschen Weihnachtslieder",
+      "durationSeconds": 145,
+      "plainLyric": "Oh du fröhliche\nOh du selige\nGnadenbringende Weihnachtszeit\nWelt ging verloren\nChrist ward geboren\nFreue, freue dich, oh Christenheit!\n\nOh du fröhliche\nOh du selige\nGnadenbringende Weihnachtszeit\n\nChrist ist erschienen\nUns zu versühnen\nFreue, freue dich, oh Christenheit!\n\nOh du fröhliche\nOh du selige\nGnadenbringende Weihnachtszeit\nHimmlische Heere\nJauchzen Dir Ehre\nFreue, freue dich, oh Christenheit!",
+      "syncedLyrics": "[00:09.93]Oh du fröhliche\n[00:14.47]Oh du selige\n[00:19.27]Gnadenbringende Weihnachtszeit\n[00:28.45]Welt ging verloren\n[00:33.36]Christ ward geboren\n[00:37.06]Freue, freue dich, oh Christenheit!\n[00:55.25]Oh du fröhliche\n[00:59.76]Oh du selige\n[01:04.42]Gnadenbringende Weihnachtszeit\n[01:13.49]Christ ist erschienen\n[01:17.53]Uns zu versühnen\n[01:21.55]Freue, freue dich, oh Christenheit!\n[01:40.44]Oh du fröhliche\n[01:45.08]Oh du selige\n[01:49.33]Gnadenbringende Weihnachtszeit\n[01:58.12]Himmlische Heere\n[02:02.84]Jauchzen Dir Ehre\n[02:07.50]Freue, freue dich, oh Christenheit!",
+      "richSyncLyrics": null,
+      "trackType": null,
+      "vote": 100,
+      "contributor": "LRCLIB / HiFi Community",
+      "contributorEmail": "lyrics@hifi.org"
+    }
+  ]
+}
