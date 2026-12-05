@@ -1,0 +1,21 @@
+{
+  "success": true,
+  "error": null,
+  "data": [
+    {
+      "id": "1CR4veWuylk",
+      "videoId": "1CR4veWuylk",
+      "songTitle": "Lizzy McAlpine - Staying (Official Audio)",
+      "artistName": "Lizzy McAlpine",
+      "albumName": "Lizzy McAlpine - Staying (Official Audio)",
+      "durationSeconds": 153,
+      "plainLyric": "Whisper to me, baby\nI'm too far gone to care\nI wish I coulda said what I meant when it was right there\nNow I'm laying in bed with you\nAnd you're fallin' asleep\nHow can you look so peaceful\nWhen you know I'm gonna leave?\n\nWhat happens when you love me dry?\nI give myself to help you get by\nI keep on lyin' and sweatin' at night\nHold me until someone sends me a sign\nMm-mm, mm, mm-mm, mm-mm\n\nMaybe I would be okay if I let this go forever\nSend it into space and watch the planets turn\nMaybe I will, someday, let this go forever\nHold me until I find the nerve (oh, oh-oh, oh)\n\n(Whoa-oh, oh, oh-oh, oh)\n(Whoa, oh-oh)\n(Oh, oh, oh)\n(Whoa, oh-oh, oh-oh, oh)",
+      "syncedLyrics": "[00:00.47] Whisper to me, baby\n[00:03.58] I'm too far gone to care\n[00:06.23] I wish I coulda said what I meant when it was right there\n[00:14.13] Now I'm laying in bed with you\n[00:17.68] And you're fallin' asleep\n[00:20.96] How can you look so peaceful\n[00:25.22] When you know I'm gonna leave?\n[00:30.91] \n[00:35.47] What happens when you love me dry?\n[00:42.02] I give myself to help you get by\n[00:48.96] I keep on lyin' and sweatin' at night\n[00:55.80] Hold me until someone sends me a sign\n[01:06.77] Mm-mm, mm, mm-mm, mm-mm\n[01:15.49] \n[01:31.33] Maybe I would be okay if I let this go forever\n[01:38.26] Send it into space and watch the planets turn\n[01:45.56] Maybe I will, someday, let this go forever\n[01:52.61] Hold me until I find the nerve (oh, oh-oh, oh)\n[02:07.29] (Whoa-oh, oh, oh-oh, oh)\n[02:13.63] (Whoa, oh-oh)\n[02:16.42] (Oh, oh, oh)\n[02:21.17] (Whoa, oh-oh, oh-oh, oh)\n[02:25.38] ",
+      "richSyncLyrics": null,
+      "trackType": null,
+      "vote": 100,
+      "contributor": "LRCLIB / HiFi Community",
+      "contributorEmail": "lyrics@hifi.org"
+    }
+  ]
+}
