@@ -1,0 +1,21 @@
+{
+  "success": true,
+  "error": null,
+  "data": [
+    {
+      "id": "MylLvKklskg",
+      "videoId": "MylLvKklskg",
+      "songTitle": "Pahintulot",
+      "artistName": "shirebound",
+      "albumName": "Pahintulot",
+      "durationSeconds": 298,
+      "plainLyric": "Giliw, kung pahihintulutan mo ako\nIpagkakatiwala ko sana sa 'yo ang puso ko\n\nAlamat lang ba\nAng pahinga ng dalawang puyat\nSa pira-pirasong mga bugtong?\nNagtatanong\n\nSagot ay 'di mahalaga\nSapat na sa 'king nariyan ka\nPaumanhin, paumanhin\nSalat sa kasanayang linawin\n\nGiliw, kung pahihintulutan mo ako\nAy 'papakilala ko sana sa 'yo ang buong mundo\n\nBalagtasan ng nagtatapatang makatang\nMaligalig ang mga tugma\nLimot na kung paano ang umasa\n\nGiliw, kung pahihintulutan mo ako\nAng aking hangganan ay ipapamalas ko sa 'yo\n\nGiliw, 'pinakikiusap ko sa 'yo\nSana'y pakaiingatan 'yang puso ko",
+      "syncedLyrics": "[00:14.00]Giliw, kung pahihintulutan mo ako\n[00:27.19]Ipagkakatiwala ko sana sa 'yo ang puso ko\n[00:55.85]Alamat lang ba\n[01:00.58]Ang pahinga ng dalawang puyat\n[01:08.59]Sa pira-pirasong mga bugtong?\n[01:18.85]Nagtatanong\n[01:23.44]Sagot ay 'di mahalaga\n[01:30.04]Sapat na sa 'king nariyan ka\n[01:36.44]Paumanhin, paumanhin\n[01:44.34]Salat sa kasanayang linawin\n[01:51.48]Giliw, kung pahihintulutan mo ako\n[02:04.44]Ay 'papakilala ko sana sa 'yo ang buong mundo\n[02:33.12]Balagtasan ng nagtatapatang makatang\n[02:45.87]Maligalig ang mga tugma\n[02:53.72]Limot na kung paano ang umasa\n[03:14.92]Giliw, kung pahihintulutan mo ako\n[03:28.54]Ang aking hangganan ay ipapamalas ko sa 'yo\n[04:10.66]Giliw, 'pinakikiusap ko sa 'yo\n[04:24.37]Sana'y pakaiingatan 'yang puso ko",
+      "richSyncLyrics": null,
+      "trackType": null,
+      "vote": 100,
+      "contributor": "LRCLIB / HiFi Community",
+      "contributorEmail": "lyrics@hifi.org"
+    }
+  ]
+}
