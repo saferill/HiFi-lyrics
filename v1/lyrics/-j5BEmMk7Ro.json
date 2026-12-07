@@ -1,0 +1,21 @@
+{
+  "success": true,
+  "error": null,
+  "data": [
+    {
+      "id": "-j5BEmMk7Ro",
+      "videoId": "-j5BEmMk7Ro",
+      "songTitle": "The End Of The World (From “Avengers: Doomsday”)",
+      "artistName": "SIENNA SPIRO",
+      "albumName": "SIENNA SPIRO",
+      "durationSeconds": 171,
+      "plainLyric": "Why does the sun go on shining?\nWhy does the sea rush to shore?\nDon't they know it's the end of the world?\n'Cause you don't love me anymore\n\nWhy do the birds go on singing?\nWhy do the stars glow above?\nDon't they know it's the end of the world?\nIt ended when I lost your love\n\nI wake up in the morning, and I wonder\nWhy everything's the same as it was\nI can't understand, no, I can't understand\nHow life goes on the way it does\n\nWhy does my heart go on beating?\nAnd why do these eyes of mine cry?\nDon't they know it's the end of the world?\nIt ended when you said goodbye\n\nDon't they know it's the end of the world?\nIt ended when you said goodbye",
+      "syncedLyrics": "[00:07.32] Why does the sun go on shining?\n[00:14.36] Why does the sea rush to shore?\n[00:21.20] Don't they know it's the end of the world?\n[00:27.87] 'Cause you don't love me anymore\n[00:35.24] Why do the birds go on singing?\n[00:42.26] Why do the stars glow above?\n[00:49.26] Don't they know it's the end of the world?\n[00:55.91] It ended when I lost your love\n[01:02.89] I wake up in the morning, and I wonder\n[01:09.93] Why everything's the same as it was\n[01:16.92] I can't understand, no, I can't understand\n[01:23.87] How life goes on the way it does\n[01:31.12] Why does my heart go on beating?\n[01:37.93] And why do these eyes of mine cry?\n[01:45.14] Don't they know it's the end of the world?\n[01:51.93] It ended when you said goodbye\n[01:58.32] \n[02:13.20] Don't they know it's the end of the world?\n[02:19.99] It ended when you said goodbye\n[02:30.39] ",
+      "richSyncLyrics": null,
+      "trackType": null,
+      "vote": 100,
+      "contributor": "LRCLIB / HiFi Community",
+      "contributorEmail": "lyrics@hifi.org"
+    }
+  ]
+}
