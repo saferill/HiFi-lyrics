@@ -1,0 +1,21 @@
+{
+  "success": true,
+  "error": null,
+  "data": [
+    {
+      "id": "UBttF6YVXzY",
+      "videoId": "UBttF6YVXzY",
+      "songTitle": "Have Yourself A Merry Little Christmas",
+      "artistName": "Judy Garland",
+      "albumName": "Have Yourself A Merry Little Christmas",
+      "durationSeconds": 162,
+      "plainLyric": "Have yourself a merry little Christmas\nLet your heart be light\nNext year all our troubles will be out of sight\n\nHave yourself a merry little Christmas\nMake the Yuletide gay\nNext year all our troubles will be miles away\n\nOnce again as in olden days\nHappy golden days of yore\nFaithful friends who were near to us\nWill be dear to us once more\n\nSomeday soon we all will be together\nIf the fates allow\nUntil then, we'll have to muddle through somehow\nSo, have yourself a merry little Christmas now",
+      "syncedLyrics": "[00:19.57] Have yourself a merry little Christmas\n[00:26.45] Let your heart be light\n[00:33.12] Next year all our troubles will be out of sight\n[00:47.42] Have yourself a merry little Christmas\n[00:55.08] Make the Yuletide gay\n[01:01.39] Next year all our troubles will be miles away\n[01:15.40] Once again as in olden days\n[01:21.03] Happy golden days of yore\n[01:27.96] Faithful friends who were near to us\n[01:34.96] Will be dear to us once more\n[01:44.59] Someday soon we all will be together\n[01:52.12] If the fates allow\n[01:58.68] Until then, we'll have to muddle through somehow\n[02:10.78] So, have yourself a merry little Christmas now\n[02:31.46] ",
+      "richSyncLyrics": null,
+      "trackType": null,
+      "vote": 100,
+      "contributor": "LRCLIB / HiFi Community",
+      "contributorEmail": "lyrics@hifi.org"
+    }
+  ]
+}
