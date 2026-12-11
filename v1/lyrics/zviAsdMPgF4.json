@@ -1,0 +1,21 @@
+{
+  "success": true,
+  "error": null,
+  "data": [
+    {
+      "id": "zviAsdMPgF4",
+      "videoId": "zviAsdMPgF4",
+      "songTitle": "Christmas Eve / Sarajevo 12/24 - Instrumental",
+      "artistName": "Trans-Siberian Orchestra",
+      "albumName": "Christmas Eve and Other Stories",
+      "durationSeconds": 205,
+      "plainLyric": "He took her to a corner\nWith an old kinescope\nThat long ago spilled out dreams\nAnd would again he hoped\nAnd placing a coin in its slot\nHe bid her look inside\nWhere shadows from the distant past\nCould once more come alive",
+      "syncedLyrics": "",
+      "richSyncLyrics": null,
+      "trackType": null,
+      "vote": 100,
+      "contributor": "LRCLIB / HiFi Community",
+      "contributorEmail": "lyrics@hifi.org"
+    }
+  ]
+}

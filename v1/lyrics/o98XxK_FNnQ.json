@@ -1,0 +1,21 @@
+{
+  "success": true,
+  "error": null,
+  "data": [
+    {
+      "id": "o98XxK_FNnQ",
+      "videoId": "o98XxK_FNnQ",
+      "songTitle": "I Love You (Te Amo)",
+      "artistName": "Fuerza Regida",
+      "albumName": "I Love You (Te Amo)",
+      "durationSeconds": 197,
+      "plainLyric": "Yo antes de irme\nQuiero decirte\nQue estoy bien triste\nPues yo I love you\n\nNo quiero perderte\nSería mi muerte\nAl no tenerte\nPues yo, I love you\n\nDime que no te vas a ir\nYo te necesito, te amo y no sé estar sin ti\nI love you\nDéjame estar cerca de ti\nNo te vayas nunca, te amo y no sé estar sin ti\nI love you\n\nNo quiero perderte\nSería mi muerte\nAl no tenerte\nPues yo I love you, I love you\n\nDime que no te vas a ir\nYo te necesito, te amo y no quiero estar sin ti\nI love you\nDéjame estar cerca de ti\nNo te vayas nunca, te amo y no sé estar sin ti\nI love you",
+      "syncedLyrics": "[00:23.31] Yo antes de irme\n[00:33.12] Quiero decirte\n[00:39.22] Que estoy bien triste\n[00:42.60] Pues yo I love you\n[00:49.19] No quiero perderte\n[00:58.96] Sería mi muerte\n[01:04.56] Al no tenerte\n[01:08.04] Pues yo, I love you\n[01:15.21] Dime que no te vas a ir\n[01:17.88] Yo te necesito, te amo y no sé estar sin ti\n[01:25.21] I love you\n[01:26.42] Déjame estar cerca de ti\n[01:29.14] No te vayas nunca, te amo y no sé estar sin ti\n[01:36.24] I love you\n[01:38.44] \n[01:59.61] No quiero perderte\n[02:09.46] Sería mi muerte\n[02:15.08] Al no tenerte\n[02:18.53] Pues yo I love you, I love you\n[02:25.67] Dime que no te vas a ir\n[02:28.55] Yo te necesito, te amo y no quiero estar sin ti\n[02:35.70] I love you\n[02:37.02] Déjame estar cerca de ti\n[02:39.86] No te vayas nunca, te amo y no sé estar sin ti\n[02:46.87] I love you\n[02:52.65] ",
+      "richSyncLyrics": null,
+      "trackType": null,
+      "vote": 100,
+      "contributor": "LRCLIB / HiFi Community",
+      "contributorEmail": "lyrics@hifi.org"
+    }
+  ]
+}
