@@ -1,0 +1,21 @@
+{
+  "success": true,
+  "error": null,
+  "data": [
+    {
+      "id": "-G84AL1Wp9Q",
+      "videoId": "-G84AL1Wp9Q",
+      "songTitle": "La Guadalupana",
+      "artistName": "Miriam Solís",
+      "albumName": "Canciones Con Mariachi A La Virgen De Guadalupe",
+      "durationSeconds": 196,
+      "plainLyric": "Desde el cielo una hermosa mañana\nDesde el cielo una hermosa mañana\nLa Guadalupana\nLa Guadalupana, la Guadalupana bajó al Tepeyac\nLa Guadalupana\nLa Guadalupana, la Guadalupana bajó al Tepeyac\nSuplicante juntaba sus manos\nSuplicante juntaba sus manos\nY eran mexicanos\nY eran mexicanos\nY eran mexicanos su porte y su faz\nY eran mexicanos\nY eran mexicanos\nY eran mexicanos su porte y su faz\nJunto al monte pasaba Juan Diego,\njunto al monte pasaba Juan Diego,\nY acercose luego,\ny acercose luego,\ny acercose luego al oír cantar\nY acercose luego,\ny acercose luego,\ny acercose luego al oír cantar\nJuan Dieguito la Virgen le dijo,\nJuan Dieguito la Virgen le dijo,\neste cerro elijo, este cerro elijo,\neste cerro elijo para hacer mi altar\neste cerro elijo, este cerro elijo,\neste cerro elijo para hacer mi altar\nen la tilma entre rosas pintadas,\nen la tilma entre rosas pintadas\nSu imagen amada, su imagen amada,\nsu imagen amada se dignó dejar\nSu imagen amada, su imagen amada,\nsu imagen amada se dignó dejar\nDesde el cielo una hermosa mañana\nDesde el cielo una hermosa mañana\nLa Guadalupana\nLa Guadalupana, la Guadalupana bajó al Tepeyac\nLa Guadalupana\nLa Guadalupana, la Guadalupana bajó al Tepeyac",
+      "syncedLyrics": "",
+      "richSyncLyrics": null,
+      "trackType": null,
+      "vote": 100,
+      "contributor": "LRCLIB / HiFi Community",
+      "contributorEmail": "lyrics@hifi.org"
+    }
+  ]
+}
