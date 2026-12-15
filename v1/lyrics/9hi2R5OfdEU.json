@@ -1,0 +1,21 @@
+{
+  "success": true,
+  "error": null,
+  "data": [
+    {
+      "id": "9hi2R5OfdEU",
+      "videoId": "9hi2R5OfdEU",
+      "songTitle": "Adeste Fideles",
+      "artistName": "Nat King Cole",
+      "albumName": "Christmas with Nat King Cole and Fred Waring & The Pennsylvanians",
+      "durationSeconds": 148,
+      "plainLyric": "O come, all ye faithful\nJoyful and triumphant\nO come ye, O come ye, to Bethlehem\nCome and behold Him\nBorn the King of angels\n\nO come, let us adore Him\nO come, let us adore Him\nO come, let us adore Him\nChrist the Lord\n\nAdeste fideles\nLaeti triumphantes\nVenite, venite in Bethlehem\nNatum videte\nRegem Angelorum\n\nVenite adoremus\nVenite adoremus\nVenite adoremus\nDominum",
+      "syncedLyrics": "[00:15.29] O come, all ye faithful\n[00:21.57] Joyful and triumphant\n[00:27.19] O come ye, O come ye, to Bethlehem\n[00:38.67] Come and behold Him\n[00:43.96] Born the King of angels\n[00:48.88] O come, let us adore Him\n[00:54.34] O come, let us adore Him\n[01:00.12] O come, let us adore Him\n[01:07.23] Christ the Lord\n[01:13.88] Adeste fideles\n[01:19.97] Laeti triumphantes\n[01:24.34] Venite, venite in Bethlehem\n[01:36.26] Natum videte\n[01:41.75] Regem Angelorum\n[01:47.05] Venite adoremus\n[01:52.50] Venite adoremus\n[01:58.36] Venite adoremus\n[02:08.21] Dominum\n[02:16.17] ",
+      "richSyncLyrics": null,
+      "trackType": null,
+      "vote": 100,
+      "contributor": "LRCLIB / HiFi Community",
+      "contributorEmail": "lyrics@hifi.org"
+    }
+  ]
+}
