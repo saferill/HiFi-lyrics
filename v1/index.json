@@ -1,13 +1,13 @@
 {
   "service": "HiFi Lyrics Repository",
   "version": "2.0.0",
-  "last_updated": "2026-12-16T22:15:39Z",
-  "total_tracks": 22614,
+  "last_updated": "2026-12-17T04:53:55Z",
+  "total_tracks": 22814,
   "index_basis": "video_id_files",
-  "valid_tracks": 22608,
-  "unique_songs": 4417,
-  "synced_tracks": 22353,
-  "unsynced_tracks": 255,
+  "valid_tracks": 22808,
+  "unique_songs": 4431,
+  "synced_tracks": 22551,
+  "unsynced_tracks": 257,
   "flagged_tracks": 6,
   "status": "online"
 }
