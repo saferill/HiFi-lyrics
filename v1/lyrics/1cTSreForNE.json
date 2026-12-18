@@ -1,0 +1,21 @@
+{
+  "success": true,
+  "error": null,
+  "data": [
+    {
+      "id": "1cTSreForNE",
+      "videoId": "1cTSreForNE",
+      "songTitle": "Sentimental",
+      "artistName": "Joan Sebastian",
+      "albumName": "Joan Sebastian",
+      "durationSeconds": 168,
+      "plainLyric": "No, no es que extrañe tanto el sol de tu mirada\nNi es que me falte el tierno roce de tu piel\nSencillamente, es que me canso de hacer nada\nY entonces, tiendo a recordar, a recordar cosas de ayer\n\nMas, no se piense que vivir sin ti no puedo\nHoy mi nostalgia tiene otra explicación\nSencillamente es que me amaneció nublado\nY el cielo gris, el cielo gris siempre me pone el corazón\nSentimental, sentimental\n\nNo, no es que extrañe tanto el dulce de tus besos\nY hasta disfruto la amargura que hay en mí\nEn el asfalto no florecen los cerezos\nHoy no hubo sol, hoy no hubo sol por eso es que estoy así\n\nY no se piense que vivir sin ti no puedo\nHoy mi nostalgia tiene otra explicación\nSencillamente es que amaneció nublado\nY el cielo gris, el cielo gris siempre me pone el corazón\nSentimental, sentimental",
+      "syncedLyrics": "[00:30.95] No, no es que extrañe tanto el sol de tu mirada\n[00:34.75] Ni es que me falte el tierno roce de tu piel\n[00:39.75] Sencillamente, es que me canso de hacer nada\n[00:44.68] Y entonces, tiendo a recordar, a recordar cosas de ayer\n[00:52.22] Mas, no se piense que vivir sin ti no puedo\n[00:56.52] Hoy mi nostalgia tiene otra explicación\n[01:00.83] Sencillamente es que me amaneció nublado\n[01:05.78] Y el cielo gris, el cielo gris siempre me pone el corazón\n[01:11.93] Sentimental, sentimental\n[01:20.77] \n[01:38.10] No, no es que extrañe tanto el dulce de tus besos\n[01:42.62] Y hasta disfruto la amargura que hay en mí\n[01:47.03] En el asfalto no florecen los cerezos\n[01:52.58] Hoy no hubo sol, hoy no hubo sol por eso es que estoy así\n[01:58.47] Y no se piense que vivir sin ti no puedo\n[02:02.85] Hoy mi nostalgia tiene otra explicación\n[02:07.19] Sencillamente es que amaneció nublado\n[02:11.84] Y el cielo gris, el cielo gris siempre me pone el corazón\n[02:18.27] Sentimental, sentimental\n[02:26.39] ",
+      "richSyncLyrics": null,
+      "trackType": null,
+      "vote": 100,
+      "contributor": "LRCLIB / HiFi Community",
+      "contributorEmail": "lyrics@hifi.org"
+    }
+  ]
+}
