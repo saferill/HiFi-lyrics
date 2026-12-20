@@ -1,0 +1,21 @@
+{
+  "success": true,
+  "error": null,
+  "data": [
+    {
+      "id": "AFuY0NGFPHU",
+      "videoId": "AFuY0NGFPHU",
+      "songTitle": "I'll Be Home For Christmas",
+      "artistName": "Michael Bublé",
+      "albumName": "I'll Be Home For Christmas",
+      "durationSeconds": 265,
+      "plainLyric": "I'll be home for Christmas\nYou can plan on me\nPlease have snow and mistletoe\nAnd presents by the tree\nChristmas eve will find me\nWhere the love light gleams\nI'll be home for Christmas\nIf only in my dreams\nI'll be home for Christmas\nYou can plan on me\nPlease have some snow and mistletoe\nAnd presents by the tree\nChristmas eve will find me\nWhere the love light gleams\nI'll be home for Christmas\nIf only in my dreams\nI'll be home for Christmas\nIf only in my dreams",
+      "syncedLyrics": "[00:12.21] I'll be home for Christmas\n[00:21.40] You can plan on me\n[00:30.96] Please have snow and mistletoe\n[00:40.16] And presents by the tree\n[00:50.18] Christmas eve will find me\n[01:02.67] Where the love light gleams\n[01:14.38] I'll be home for Christmas\n[01:26.38] If only in my dreams\n[01:44.84] I'll be home for Christmas\n[01:56.45] You can plan on me\n[02:09.37] Please have some snow and mistletoe\n[02:19.40] And presents by the tree\n[02:30.94] Christmas eve will find me\n[02:42.85] Where the love light gleams\n[02:54.24] I'll be home for Christmas\n[03:05.38] If only in my dreams\n[03:41.75] I'll be home for Christmas\n[03:55.01] If only in my dreams",
+      "richSyncLyrics": null,
+      "trackType": null,
+      "vote": 100,
+      "contributor": "LRCLIB / HiFi Community",
+      "contributorEmail": "lyrics@hifi.org"
+    }
+  ]
+}
