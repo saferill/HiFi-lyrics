@@ -1,0 +1,21 @@
+{
+  "success": true,
+  "error": null,
+  "data": [
+    {
+      "id": "BkyWN7rc-yM",
+      "videoId": "BkyWN7rc-yM",
+      "songTitle": "O Holy Night - Spotify Singles Holiday",
+      "artistName": "Ravyn Lenae",
+      "albumName": "O Holy Night - Spotify Singles Holiday",
+      "durationSeconds": 180,
+      "plainLyric": "O Holy night, the stars are brightly shining\nIt is the night of our dear Savior's birth\nLong lay the world in sin and error pining\n'Til He appeared and the soul felt it's worth\n\nA thrill of hope the weary world rejoices\nFor yonder breaks a new and glorious morn\n\nFall on your knees\nO hear the angel voices!\nO night divine\nO night when Christ was born\n\nO night divine!\nO night\nO night divine!\n\nFall on your knees\nO hear the angel voices!\nO night divine\nO night when Christ was born\n\nO night divine!\nO night\nO night divine! Oh-oh",
+      "syncedLyrics": "[00:08.76] O Holy night, the stars are brightly shining\n[00:17.93] It is the night of our dear Savior's birth\n[00:28.42] Long lay the world in sin and error pining\n[00:37.74] 'Til He appeared and the soul felt it's worth\n[00:47.30] A thrill of hope the weary world rejoices\n[00:55.90] For yonder breaks a new and glorious morn\n[01:05.31] Fall on your knees\n[01:13.92] O hear the angel voices!\n[01:22.23] O night divine\n[01:30.89] O night when Christ was born\n[01:39.68] O night divine!\n[01:47.87] O night\n[01:51.85] O night divine!\n[02:01.50] Fall on your knees\n[02:10.04] O hear the angel voices!\n[02:18.84] O night divine\n[02:27.66] O night when Christ was born\n[02:35.69] O night divine!\n[02:43.88] O night\n[02:47.60] O night divine! Oh-oh\n[02:56.89] ",
+      "richSyncLyrics": null,
+      "trackType": null,
+      "vote": 100,
+      "contributor": "LRCLIB / HiFi Community",
+      "contributorEmail": "lyrics@hifi.org"
+    }
+  ]
+}
