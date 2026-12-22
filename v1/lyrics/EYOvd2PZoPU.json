@@ -1,0 +1,21 @@
+{
+  "success": true,
+  "error": null,
+  "data": [
+    {
+      "id": "EYOvd2PZoPU",
+      "videoId": "EYOvd2PZoPU",
+      "songTitle": "I'll Be Home For Christmas - Single Version",
+      "artistName": "Bing Crosby",
+      "albumName": "White Christmas",
+      "durationSeconds": 175,
+      "plainLyric": "I'll be home for Christmas\nYou can plan on me\nPlease have snow and mistletoe\nAnd presents on the tree\n\nChristmas Eve'll find me\nWhere the love light gleams\nI'll be home for Christmas\nIf only in my dreams\n\nI'll be home for Christmas\nYou can plan on me\nPlease have snow and mistletoe\nAnd presents on the tree\n\nChristmas Eve will find me\nWhere the love light gleams\nI'll be home for Christmas\nIf only in my dreams",
+      "syncedLyrics": "[00:07.33] I'll be home for Christmas\n[00:14.61] You can plan on me\n[00:21.11] Please have snow and mistletoe\n[00:28.88] And presents on the tree\n[00:37.10] Christmas Eve'll find me\n[00:45.05] Where the love light gleams\n[00:52.75] I'll be home for Christmas\n[01:01.77] \n[01:03.85] If only in my dreams\n[01:14.49] \n[01:17.05] I'll be home for Christmas\n[01:23.25] \n[01:26.98] You can plan on me\n[01:35.01] \n[01:39.22] Please have snow and mistletoe\n[01:47.25] \n[01:50.02] And presents on the tree\n[02:01.63] Christmas Eve will find me\n[02:12.78] Where the love light gleams\n[02:22.23] I'll be home for Christmas\n[02:34.91] \n[02:37.70] If only in my dreams\n[02:47.66] ",
+      "richSyncLyrics": null,
+      "trackType": null,
+      "vote": 100,
+      "contributor": "LRCLIB / HiFi Community",
+      "contributorEmail": "lyrics@hifi.org"
+    }
+  ]
+}
