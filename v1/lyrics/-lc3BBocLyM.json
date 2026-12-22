@@ -1,0 +1,21 @@
+{
+  "success": true,
+  "error": null,
+  "data": [
+    {
+      "id": "-lc3BBocLyM",
+      "videoId": "-lc3BBocLyM",
+      "songTitle": "Santa Claus Llegó a La Ciudad",
+      "artistName": "Luis Miguel",
+      "albumName": "Navidades Luis Miguel",
+      "durationSeconds": 116,
+      "plainLyric": "Sabes mi amor, pórtate bien\nNo debes llorar, ya sabes por qué\nSanta Claus llegó a la ciudad\n\nÉl todo lo apunta, él todo lo ve\nTe sigue los pasos estés donde estés\nSanta Claus llegó a la ciudad\n\nTe observa cuando duermes\nTe mira al despertar\nNo intentes ocultarte de él\nPues siempre te verá\n\nÉl sabe de ti, el sabe de mí\nÉl lo sabe todo, no intentes huir\nSanta Claus llegó a la ciudad\n\nSanta Claus llegó a la ciudad\n\nSanta Claus llegó a la ciudad\n\nTe observa cuando duermes\nTe mira al despertar\nNo intentes ocultarte de él\nPues siempre te verá\n\nÉl sabe de ti, el sabe de mí\nÉl lo sabe todo, no intentes huir\nSanta Claus llegó, Santa Claus llegó\nSanta Claus llegó a la ciudad",
+      "syncedLyrics": "[00:12.52] Sabes mi amor, pórtate bien\n[00:15.21] No debes llorar, ya sabes por qué\n[00:18.02] Santa Claus llegó a la ciudad\n[00:23.69] Él todo lo apunta, él todo lo ve\n[00:26.67] Te sigue los pasos estés donde estés\n[00:29.55] Santa Claus llegó a la ciudad\n[00:34.84] Te observa cuando duermes\n[00:37.81] Te mira al despertar\n[00:40.65] No intentes ocultarte de él\n[00:43.40] Pues siempre te verá\n[00:46.28] Él sabe de ti, el sabe de mí\n[00:49.36] Él lo sabe todo, no intentes huir\n[00:52.18] Santa Claus llegó a la ciudad\n[00:57.06] \n[01:03.15] Santa Claus llegó a la ciudad\n[01:08.75] \n[01:14.59] Santa Claus llegó a la ciudad\n[01:20.12] Te observa cuando duermes\n[01:23.15] Te mira al despertar\n[01:25.96] No intentes ocultarte de él\n[01:28.81] Pues siempre te verá\n[01:31.55] Él sabe de ti, el sabe de mí\n[01:34.35] Él lo sabe todo, no intentes huir\n[01:37.43] Santa Claus llegó, Santa Claus llegó\n[01:42.98] Santa Claus llegó a la ciudad\n[01:48.84] ",
+      "richSyncLyrics": null,
+      "trackType": null,
+      "vote": 100,
+      "contributor": "LRCLIB / HiFi Community",
+      "contributorEmail": "lyrics@hifi.org"
+    }
+  ]
+}
