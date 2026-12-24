@@ -1,0 +1,21 @@
+{
+  "success": true,
+  "error": null,
+  "data": [
+    {
+      "id": "cLdoY7C0n0c",
+      "videoId": "cLdoY7C0n0c",
+      "songTitle": "Holiday Road - Spotify Singles Holiday",
+      "artistName": "Kesha",
+      "albumName": "Holiday Road - Spotify Singles Holiday",
+      "durationSeconds": 121,
+      "plainLyric": "I found out long ago\nIt's a long way down this Holiday Road\nHoliday Road\nHoliday Road\n\nJack be nimble, Jack be quick\nTake a ride on the West Coast Kick\nHoliday Road\nHoliday Road\nHoliday Road\nHoliday Road\n\nGrab your money\nGrab your clothes\nGrab your baby, hit the road\nY'all need a holiday\nY'all need a holiday\nGrab your money\nGrab your clothes\nGrab your baby, hit the road\nY'all need a holiday\nY'all need a holiday\n\nHoliday Road\nHoliday Road\nHoliday Road\nHoliday Road",
+      "syncedLyrics": "[00:05.63] I found out long ago\n[00:10.96] It's a long way down this Holiday Road\n[00:16.37] Holiday Road\n[00:22.16] Holiday Road\n[00:33.77] Jack be nimble, Jack be quick\n[00:39.41] Take a ride on the West Coast Kick\n[00:44.48] Holiday Road\n[00:50.14] Holiday Road\n[00:55.71] Holiday Road\n[01:01.48] Holiday Road\n[01:12.66] Grab your money\n[01:14.33] Grab your clothes\n[01:15.50] Grab your baby, hit the road\n[01:18.85] Y'all need a holiday\n[01:21.62] Y'all need a holiday\n[01:24.17] Grab your money\n[01:25.51] Grab your clothes\n[01:26.96] Grab your baby, hit the road\n[01:30.29] Y'all need a holiday\n[01:33.10] Y'all need a holiday\n[01:35.38] Holiday Road\n[01:41.00] Holiday Road\n[01:46.83] Holiday Road\n[01:52.01] Holiday Road\n[01:57.72] ",
+      "richSyncLyrics": null,
+      "trackType": null,
+      "vote": 100,
+      "contributor": "LRCLIB / HiFi Community",
+      "contributorEmail": "lyrics@hifi.org"
+    }
+  ]
+}
