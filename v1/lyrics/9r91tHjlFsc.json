@@ -1,0 +1,21 @@
+{
+  "success": true,
+  "error": null,
+  "data": [
+    {
+      "id": "9r91tHjlFsc",
+      "videoId": "9r91tHjlFsc",
+      "songTitle": "Hark! The Herald Angels Sing - Remastered 1999",
+      "artistName": "Frank Sinatra",
+      "albumName": "A Jolly Christmas From Frank Sinatra",
+      "durationSeconds": 145,
+      "plainLyric": "Hark! The herald angels sing\n\"Glory to the newborn King!\nPeace on earth, and mercy mild\nGod and sinners reconciled\"\n\nJoyful, all ye nations, rise\nJoin the triumph of the skies\nWith th' angelic host proclaim\n\"Christ is born in Bethlehem\"\nHark! The herald angels sing\n\"Glory to the newborn King!\"\n\nHark! The herald angels sing\n\"Glory to the newborn King!\nPeace on earth, and mercy mild\nGod and sinners reconciled\"\n\nJoyful, all ye nations, rise\nJoin the triumph of the skies\nWith th' angelic host proclaim\n\"Christ is born in Bethlehem\"\nHark! The herald angels sing\n\"Glory to the newborn King!\"",
+      "syncedLyrics": "[00:10.80] Hark! The herald angels sing\n[00:15.13] \"Glory to the newborn King!\n[00:19.69] Peace on earth, and mercy mild\n[00:24.41] God and sinners reconciled\"\n[00:29.26] Joyful, all ye nations, rise\n[00:34.35] Join the triumph of the skies\n[00:39.37] With th' angelic host proclaim\n[00:44.32] \"Christ is born in Bethlehem\"\n[00:50.26] Hark! The herald angels sing\n[00:55.34] \"Glory to the newborn King!\"\n[01:02.03] Hark! The herald angels sing\n[01:07.94] \"Glory to the newborn King!\n[01:14.30] Peace on earth, and mercy mild\n[01:22.10] God and sinners reconciled\"\n[01:28.91] Joyful, all ye nations, rise\n[01:34.23] Join the triumph of the skies\n[01:39.53] With th' angelic host proclaim\n[01:45.20] \"Christ is born in Bethlehem\"\n[01:50.58] Hark! The herald angels sing\n[01:56.47] \"Glory to the newborn King!\"\n[02:05.16] ",
+      "richSyncLyrics": null,
+      "trackType": null,
+      "vote": 100,
+      "contributor": "LRCLIB / HiFi Community",
+      "contributorEmail": "lyrics@hifi.org"
+    }
+  ]
+}

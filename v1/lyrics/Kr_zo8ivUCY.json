@@ -1,0 +1,21 @@
+{
+  "success": true,
+  "error": null,
+  "data": [
+    {
+      "id": "Kr_zo8ivUCY",
+      "videoId": "Kr_zo8ivUCY",
+      "songTitle": "The Christmas Waltz - Remastered 1999",
+      "artistName": "Frank Sinatra",
+      "albumName": "A Jolly Christmas From Frank Sinatra",
+      "durationSeconds": 202,
+      "plainLyric": "Frosted windowpanes\nCandles gleaming inside\nPainted candy canes on the tree\nSanta's on his way\nHe's filled his sleigh with things\nThings for you and me\n\nIt's that time of year\nWhen the world falls in love\nEv'ry song you hear seems to say,\n\"Merry Christmas,\nMay your New Year dreams come true\"\n\nAnd this song of mine\nIn three-quarter time\nWishes you and yours\nThe same thing, too",
+      "syncedLyrics": "[00:11.58] Frosted windowpanes\n[00:24.46] Candles gleaming inside\n[00:28.34] Painted candy canes on the tree\n[00:34.70] Santa's on his way\n[00:37.69] He's filled his sleigh with things\n[00:42.73] Things for you and me\n[00:49.09] It's that time of year\n[00:53.66] When the world falls in love\n[00:57.42] Ev'ry song you hear seems to say,\n[01:03.31] \"Merry Christmas,\n[01:07.13] May your New Year dreams come true\"\n[01:15.50] And this song of mine\n[01:19.77] In three-quarter time\n[01:22.06] Wishes you and yours\n[01:25.15] The same thing, too\n[01:28.71] ",
+      "richSyncLyrics": null,
+      "trackType": null,
+      "vote": 100,
+      "contributor": "LRCLIB / HiFi Community",
+      "contributorEmail": "lyrics@hifi.org"
+    }
+  ]
+}

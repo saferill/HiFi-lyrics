@@ -1,0 +1,21 @@
+{
+  "success": true,
+  "error": null,
+  "data": [
+    {
+      "id": "3dF9blcc8s0",
+      "videoId": "3dF9blcc8s0",
+      "songTitle": "Ave Maria",
+      "artistName": "Céline Dion",
+      "albumName": "Céline Dion",
+      "durationSeconds": 295,
+      "plainLyric": "Ave Maria\n\nMaiden mild\n\nOh, listen to a maiden's prayer\nFor thou can't hear amid the wild\nThis thou, this thou can't save amid, despair\nWe slumber safely 'til tommorrow\n\nThough we by man outcast revilved\nOh, Maiden, see a maiden's sorrow\nOh, Mother, hear a suppliant child!\nAve Maria\n\nAve Maria, gratia plena\nMaria, gratia plena\nMaria, gratia plena\nAve, ave dominus\nDominus tecum\n\nThe murky cavern's air so heavy\nShall breath of balm if thou hast smiled\nOh, Maiden, hear a maiden pleadin'\nOh, Mother, hear a suppliant child\n\nAve Maria\n\nAve Maria",
+      "syncedLyrics": "[00:04.98] Ave Maria\n[00:12.05] \n[00:32.16] Maiden mild\n[00:38.44] \n[00:40.79] Oh, listen to a maiden's prayer\n[00:45.95] \n[00:49.67] For thou can't hear amid the wild\n[00:54.31] \n[00:59.45] This thou, this thou can't save amid, despair\n[01:09.13] \n[01:12.88] We slumber safely 'til tommorrow\n[01:22.34] Though we by man outcast revilved\n[01:29.15] \n[01:31.42] Oh, Maiden, see a maiden's sorrow\n[01:38.67] \n[01:40.82] Oh, Mother, hear a suppliant child!\n[01:48.01] \n[01:50.28] Ave Maria\n[02:00.46] \n[02:21.87] Ave Maria, gratia plena\n[02:33.77] \n[02:44.14] Maria, gratia plena\n[02:49.47] \n[02:52.96] Maria, gratia plena\n[02:58.13] \n[03:02.15] Ave, ave dominus\n[03:06.85] \n[03:09.94] Dominus tecum\n[03:15.80] The murky cavern's air so heavy\n[03:20.88] \n[03:24.56] Shall breath of balm if thou hast smiled\n[03:30.05] \n[03:33.71] Oh, Maiden, hear a maiden pleadin'\n[03:38.10] \n[03:43.57] Oh, Mother, hear a suppliant child\n[03:48.34] \n[03:54.43] Ave Maria\n[04:06.73] \n[04:11.98] Ave Maria\n[04:25.22] ",
+      "richSyncLyrics": null,
+      "trackType": null,
+      "vote": 100,
+      "contributor": "LRCLIB / HiFi Community",
+      "contributorEmail": "lyrics@hifi.org"
+    }
+  ]
+}

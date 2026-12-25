@@ -1,0 +1,21 @@
+{
+  "success": true,
+  "error": null,
+  "data": [
+    {
+      "id": "JXdS2Csj5ws",
+      "videoId": "JXdS2Csj5ws",
+      "songTitle": "Silent Night",
+      "artistName": "Carpenters",
+      "albumName": "The Carpenters",
+      "durationSeconds": 199,
+      "plainLyric": "Silent night\nHoly night\nAll is calm\nAll is bright\n\n'Round yon virgin\nMother and child\nHoly infant so tender and mild\nSleep in heavenly peace\nSleep in heavenly peace\n\nSilent night\nHoly night\nAll is calm and bright\nGlorious stream from heaven afar\nHeavenly hosts sing Hallelujah\nChrist the Savior is born\nChrist the Savior is born\n\nSilent night\nHoly night\nSon of God\nLove's pure light\nRadiant beams from thy holy face\nWith the dawn of redeeming grace\nJesus, Lord at thy birth\nJesus, Lord at thy birth",
+      "syncedLyrics": "[00:16.02] Silent night\n[00:20.08] Holy night\n[00:24.09] All is calm\n[00:28.00] All is bright\n[00:32.03] 'Round yon virgin\n[00:36.07] Mother and child\n[00:41.06] Holy infant so tender and mild\n[00:48.09] Sleep in heavenly peace\n[00:56.02] Sleep in heavenly peace\n[01:08.08] Silent night\n[01:12.08] Holy night\n[01:16.06] All is calm and bright\n[01:21.03] Glorious stream from heaven afar\n[01:29.03] Heavenly hosts sing Hallelujah\n[01:38.04] Christ the Savior is born\n[01:46.07] Christ the Savior is born\n[02:11.05] Silent night\n[02:15.09] Holy night\n[02:19.08] Son of God\n[02:23.03] Love's pure light\n[02:28.06] Radiant beams from thy holy face\n[02:36.00] With the dawn of redeeming grace\n[02:44.07] Jesus, Lord at thy birth\n[02:53.08] Jesus, Lord at thy birth\n[03:14.01] ",
+      "richSyncLyrics": null,
+      "trackType": null,
+      "vote": 100,
+      "contributor": "LRCLIB / HiFi Community",
+      "contributorEmail": "lyrics@hifi.org"
+    }
+  ]
+}
