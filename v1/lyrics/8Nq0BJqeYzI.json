@@ -1,0 +1,21 @@
+{
+  "success": true,
+  "error": null,
+  "data": [
+    {
+      "id": "8Nq0BJqeYzI",
+      "videoId": "8Nq0BJqeYzI",
+      "songTitle": "Campanas de Belén",
+      "artistName": "Raya Real",
+      "albumName": "Villancicos de Siempre",
+      "durationSeconds": 130,
+      "plainLyric": "Campana sobre campana\nY sobre campana una\nAsómate a la ventana\nVerás al niño en la cuna\n\n¡Belén! ¡campanas de Belén!\nQue los ángeles tocan, ¿qué nueva nos traéis?\n\nRecogido tu rebaño\n¿A dónde vas pastorcillo?\nVoy a llevar al portal\nRequesón, manteca y vino\n\n¡Belén! ¡campanas de Belén!\nQue los ángeles tocan, ¿qué nueva nos traéis?\n\nCampana sobre campana\nY sobre campana dos\nAsómate a la ventana\nVerás al niño de Dios\n\n¡Belén! ¡campanas de Belén!\nQue los ángeles tocan, ¿qué nueva nos traéis?\n\nCaminando a medianoche\n¿Hacia dónde vas pastor?\nTe llevo al niño que nace\nComo Dios, mi corazón\n\n¡Belén! ¡campanas de Belén!\nQue los ángeles tocan, ¿qué nueva nos traéis?\n\n¡Belén! ¡campanas de Belén!\nQue los ángeles tocan, ¿qué nueva nos traéis?",
+      "syncedLyrics": "[00:11.69] Campana sobre campana\n[00:15.43] Y sobre campana una\n[00:19.22] Asómate a la ventana\n[00:22.37] Verás al niño en la cuna\n[00:25.79] ¡Belén! ¡campanas de Belén!\n[00:26.90] Que los ángeles tocan, ¿qué nueva nos traéis?\n[00:38.71] Recogido tu rebaño\n[00:41.02] ¿A dónde vas pastorcillo?\n[00:41.72] Voy a llevar al portal\n[00:43.10] Requesón, manteca y vino\n[00:48.49] ¡Belén! ¡campanas de Belén!\n[00:51.76] Que los ángeles tocan, ¿qué nueva nos traéis?\n[00:58.16] Campana sobre campana\n[01:06.25] Y sobre campana dos\n[01:12.51] Asómate a la ventana\n[01:18.17] Verás al niño de Dios\n[01:23.51] ¡Belén! ¡campanas de Belén!\n[01:23.82] Que los ángeles tocan, ¿qué nueva nos traéis?\n[01:34.14] Caminando a medianoche\n[01:40.04] ¿Hacia dónde vas pastor?\n[01:41.21] Te llevo al niño que nace\n[01:43.35] Como Dios, mi corazón\n[01:49.98] ¡Belén! ¡campanas de Belén!\n[01:51.93] Que los ángeles tocan, ¿qué nueva nos traéis?\n[01:58.66] ¡Belén! ¡campanas de Belén!\n[01:59.85] Que los ángeles tocan, ¿qué nueva nos traéis?\n[02:02.73] ",
+      "richSyncLyrics": null,
+      "trackType": null,
+      "vote": 100,
+      "contributor": "LRCLIB / HiFi Community",
+      "contributorEmail": "lyrics@hifi.org"
+    }
+  ]
+}

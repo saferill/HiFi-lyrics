@@ -1,0 +1,21 @@
+{
+  "success": true,
+  "error": null,
+  "data": [
+    {
+      "id": "im2JjOhTW80",
+      "videoId": "im2JjOhTW80",
+      "songTitle": "Blue Christmas",
+      "artistName": "Michael Bublé",
+      "albumName": "Michael Bublé Christmas",
+      "durationSeconds": 223,
+      "plainLyric": "I'll have a blue Christmas without you\nI'll be so blue just thinking about you\nDecorations of red on a green Christmas tree\nWon't be the same dear, if you're not here with me\n\nAnd when those blue snowflakes start falling\nThat's when those blue memories start calling\nYou'll be doing all right\nWith your Christmas of white\nBut I'll have a blue, blue, blue, blue Christmas\nOh, let's go, let's go\n\nAnd when those blue snowflakes start falling\nThat's when those blue memories start calling\nYou'll be doing all right\nWith your Christmas of white\nAnd, I'll I'll have a blue, blue, blue, blue Christmas\n\nYes, I'll, I'll have a blue, oh, Christmas",
+      "syncedLyrics": "[00:09.82] I'll have a blue Christmas without you\n[00:22.01] I'll be so blue just thinking about you\n[00:33.36] Decorations of red on a green Christmas tree\n[00:46.16] Won't be the same dear, if you're not here with me\n[00:55.25] And when those blue snowflakes start falling\n[01:06.21] That's when those blue memories start calling\n[01:17.67] You'll be doing all right\n[01:23.22] With your Christmas of white\n[01:28.89] But I'll have a blue, blue, blue, blue Christmas\n[01:37.84] Oh, let's go, let's go\n[01:39.50] \n[02:23.32] And when those blue snowflakes start falling\n[02:35.17] That's when those blue memories start calling\n[02:47.19] You'll be doing all right\n[02:52.80] With your Christmas of white\n[02:58.71] And, I'll I'll have a blue, blue, blue, blue Christmas\n[03:06.91] \n[03:10.63] Yes, I'll, I'll have a blue, oh, Christmas\n[03:28.03] ",
+      "richSyncLyrics": null,
+      "trackType": null,
+      "vote": 100,
+      "contributor": "LRCLIB / HiFi Community",
+      "contributorEmail": "lyrics@hifi.org"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "success": true,
+  "error": null,
+  "data": [
+    {
+      "id": "5jLmzm9RgXY",
+      "videoId": "5jLmzm9RgXY",
+      "songTitle": "Blanca Navidad",
+      "artistName": "Luis Miguel",
+      "albumName": "Navidad Luis Miguel",
+      "durationSeconds": 210,
+      "plainLyric": "Oh, blanca Navidad, sueño\nQue todo es blanco alrededor\nBlanca Nochebuena\nMi mensajera\nDe paz y de buen amor\n\nOh, blanca Navidad, nieva\nUn blanco sueño y un cantar\nLa nostalgia vuelve al hogar\nAl llegar la blanca Navidad\n\nBlanca Nochebuena\nMi mensajera\nDe paz y de buen amor\n\nOh, blanca Navidad, nieva\nUn blanco sueño y un cantar\nLa nostalgia vuelve al hogar\nAl llegar la blanca Navidad",
+      "syncedLyrics": "[00:24.37] Oh, blanca Navidad, sueño\n[00:36.15] Que todo es blanco alrededor\n[00:45.29] Blanca Nochebuena\n[00:50.63] Mi mensajera\n[00:56.27] De paz y de buen amor\n[01:07.06] Oh, blanca Navidad, nieva\n[01:18.95] Un blanco sueño y un cantar\n[01:27.93] La nostalgia vuelve al hogar\n[01:38.65] Al llegar la blanca Navidad\n[01:49.63] \n[02:10.74] Blanca Nochebuena\n[02:16.00] Mi mensajera\n[02:21.56] De paz y de buen amor\n[02:32.27] Oh, blanca Navidad, nieva\n[02:44.21] Un blanco sueño y un cantar\n[02:53.38] La nostalgia vuelve al hogar\n[03:03.85] Al llegar la blanca Navidad\n[03:21.91] ",
+      "richSyncLyrics": null,
+      "trackType": null,
+      "vote": 100,
+      "contributor": "LRCLIB / HiFi Community",
+      "contributorEmail": "lyrics@hifi.org"
+    }
+  ]
+}

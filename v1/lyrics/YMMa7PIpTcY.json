@@ -1,0 +1,21 @@
+{
+  "success": true,
+  "error": null,
+  "data": [
+    {
+      "id": "YMMa7PIpTcY",
+      "videoId": "YMMa7PIpTcY",
+      "songTitle": "Have Yourself a Merry Little Christmas - Voice",
+      "artistName": "Hugh Martin, Mel Tormé",
+      "albumName": "Home Alone (Original Motion Picture Soundtrack) [Anniversary Edition]",
+      "durationSeconds": 184,
+      "plainLyric": "Have yourself a merry little Christmas\nLet your heart be light\nFrom now on, your troubles will be out of sight\n\nHave yourself a merry little Christmas\nMake the Yuletide gay\nFrom now on, your troubles will be miles away\n\nOnce again, as in olden days\nHappy golden days of yore\nLoving friends who are dear to us\nWill be near to us once more\n\nFrom now on, we all will be together\nIf the Fates allow\nBut 'til then, we'll have to muddle through somehow\nSo have yourself a merry little Christmas now\n\nThrough the years, we all will be together\nIf the Fates allow\nHang a shining star upon the highest bough\nAnd have yourself a merry little Christmas now",
+      "syncedLyrics": "[00:00.13] Have yourself a merry little Christmas\n[00:08.24] Let your heart be light\n[00:13.32] From now on, your troubles will be out of sight\n[00:25.68] Have yourself a merry little Christmas\n[00:33.13] Make the Yuletide gay\n[00:38.74] From now on, your troubles will be miles away\n[00:50.53] Once again, as in olden days\n[00:55.59] Happy golden days of yore\n[01:02.36] Loving friends who are dear to us\n[01:06.79] Will be near to us once more\n[01:14.15] From now on, we all will be together\n[01:19.90] If the Fates allow\n[01:25.78] But 'til then, we'll have to muddle through somehow\n[01:35.59] So have yourself a merry little Christmas now\n[01:49.01] \n[02:11.29] Through the years, we all will be together\n[02:18.10] If the Fates allow\n[02:22.74] Hang a shining star upon the highest bough\n[02:30.97] And have yourself a merry little Christmas now\n[03:02.27] ",
+      "richSyncLyrics": null,
+      "trackType": null,
+      "vote": 100,
+      "contributor": "LRCLIB / HiFi Community",
+      "contributorEmail": "lyrics@hifi.org"
+    }
+  ]
+}
