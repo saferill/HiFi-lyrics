@@ -1,0 +1,21 @@
+{
+  "success": true,
+  "error": null,
+  "data": [
+    {
+      "id": "X3DElVBOeuU",
+      "videoId": "X3DElVBOeuU",
+      "songTitle": "Silent Night, Holy Night (Remastered)",
+      "artistName": "Frank Sinatra",
+      "albumName": "Silent Night, Holy Night",
+      "durationSeconds": 196,
+      "plainLyric": "Silent night, holy night\nAll is calm, and all is bright\nRound yon Virgin Mother and Child\nHoly infant so tender and mild\nSleep in heavenly peace\nSleep in heavenly peace\n\nSilent night, holy night\nAll is calm, all is bright\nRound yon Virgin Mother and Child\nHoly infant so tender and mild\nSleep in heavenly peace\nSleep in heavenly peace",
+      "syncedLyrics": "[00:09.05]Silent night, holy night\n[00:22.82]All is calm, and all is bright\n[00:36.12]Round yon Virgin Mother and Child\n[00:49.72]Holy infant so tender and mild\n[01:02.49]Sleep in heavenly peace\n[01:15.67]Sleep in heavenly peace\n[01:57.65]Silent night, holy night\n[02:03.14]All is calm, all is bright\n[02:14.01]Round yon Virgin Mother and Child\n[02:24.15]Holy infant so tender and mild\n[02:36.70]Sleep in heavenly peace\n[02:43.58]Sleep in heavenly peace",
+      "richSyncLyrics": null,
+      "trackType": null,
+      "vote": 100,
+      "contributor": "LRCLIB / HiFi Community",
+      "contributorEmail": "lyrics@hifi.org"
+    }
+  ]
+}

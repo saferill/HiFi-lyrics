@@ -1,0 +1,21 @@
+{
+  "success": true,
+  "error": null,
+  "data": [
+    {
+      "id": "w59Y0f-MGWA",
+      "videoId": "w59Y0f-MGWA",
+      "songTitle": "Campana Sobre Campana",
+      "artistName": "La Oreja de Van Gogh",
+      "albumName": "Campana Sobre Campana",
+      "durationSeconds": 130,
+      "plainLyric": "Campana sobre campana,\ny sobre campana una,\nasómate a la ventana,\nverás el Niño en la cuna.\n\nBelén, campanas de Belén,\nque los Ángeles tocan\n¿Qué nuevas nos traéis?\n\nRecogido tu rebaño\n¿A dónde vas pastorcillo?\nVoy a llevar al portal\nrequesón, manteca y vino.\n\nBelén, campanas de Belén,\nque los Ángeles tocan\n¿Qué nuevas nos traéis?\n\nBelén, campanas de Belén,\nque los Ángeles tocan\n¿Qué nuevas nos traéis?\n\nCampana sobre campana,\ny sobre campana uba\nasómate a la ventana\nverás al niño en la cuna.",
+      "syncedLyrics": "[00:05.24] Campana sobre campana,\n[00:10.10] y sobre campana una,\n[00:15.21] asómate a la ventana,\n[00:20.59] verás el Niño en la cuna.\n[00:25.51] Belén, campanas de Belén,\n[00:29.32] que los Ángeles tocan\n[00:31.70] ¿Qué nuevas nos traéis?\n[00:38.53] Recogido tu rebaño\n[00:43.55] ¿A dónde vas pastorcillo?\n[00:48.80] Voy a llevar al portal\n[00:53.72] requesón, manteca y vino.\n[00:58.72] Belén, campanas de Belén,\n[01:02.65] que los Ángeles tocan\n[01:04.92] ¿Qué nuevas nos traéis?\n[01:08.97] Belén, campanas de Belén,\n[01:12.60] que los Ángeles tocan\n[01:15.09] ¿Qué nuevas nos traéis?\n[01:17.45] Campana sobre campana,\n[01:21.48] y sobre campana uba\n[01:26.99] asómate a la ventana\n[01:31.95] verás al niño en la cuna.\n[01:39.24] ",
+      "richSyncLyrics": null,
+      "trackType": null,
+      "vote": 100,
+      "contributor": "LRCLIB / HiFi Community",
+      "contributorEmail": "lyrics@hifi.org"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "success": true,
+  "error": null,
+  "data": [
+    {
+      "id": "8NSSnGUGrAM",
+      "videoId": "8NSSnGUGrAM",
+      "songTitle": "Blanca Navidad",
+      "artistName": "La Oreja de Van Gogh",
+      "albumName": "La Oreja de Van Gogh",
+      "durationSeconds": 145,
+      "plainLyric": "Oh, blanca Navidad, sueño\nQue todo es blanco alrededor\nBlanca Nochebuena\nMi mensajera de paz y de buen amor\n\nOh, blanca Navidad, nieva\nUn blanco sueño y un cantar\nLa nostalgia vuelve al hogar\nAl llegar la blanca Navidad\n\nOh, blanca Navidad, sueño\nQue todo es blanco alrededor\n(Blanca Nochebuena)\n(Mi mensajera de paz y de buen amor)\n\nLa nostalgia vuelve al hogar\nAl llegar la blanca Navidad\n(La nostalgia vuelve al hogar)\nAl llegar la blanca Navidad",
+      "syncedLyrics": "[00:20.05] Oh, blanca Navidad, sueño\n[00:26.02] Que todo es blanco alrededor\n[00:30.33] Blanca Nochebuena\n[00:33.52] Mi mensajera de paz y de buen amor\n[00:42.37] Oh, blanca Navidad, nieva\n[00:48.30] Un blanco sueño y un cantar\n[00:52.89] La nostalgia vuelve al hogar\n[00:58.59] Al llegar la blanca Navidad\n[01:04.16] \n[01:25.42] Oh, blanca Navidad, sueño\n[01:31.63] Que todo es blanco alrededor\n[01:36.28] (Blanca Nochebuena)\n[01:39.55] (Mi mensajera de paz y de buen amor)\n[01:47.44] La nostalgia vuelve al hogar\n[01:52.80] Al llegar la blanca Navidad\n[02:01.29] (La nostalgia vuelve al hogar)\n[02:09.12] Al llegar la blanca Navidad\n[02:17.19] ",
+      "richSyncLyrics": null,
+      "trackType": null,
+      "vote": 100,
+      "contributor": "LRCLIB / HiFi Community",
+      "contributorEmail": "lyrics@hifi.org"
+    }
+  ]
+}

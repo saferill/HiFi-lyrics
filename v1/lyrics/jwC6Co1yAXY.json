@@ -1,0 +1,21 @@
+{
+  "success": true,
+  "error": null,
+  "data": [
+    {
+      "id": "jwC6Co1yAXY",
+      "videoId": "jwC6Co1yAXY",
+      "songTitle": "Blue Christmas",
+      "artistName": "Dean Martin",
+      "albumName": "Christmas With Dean Martin",
+      "durationSeconds": 137,
+      "plainLyric": "I'll have a blue Christmas without you\nI'll be so blue thinking about you\nDecorations of red on a green Christmas tree\nThey won't mean a thing if you're not here with me\n\nI'll have a blue Christmas that's certain\nAnd when that blue heartache starts hurtin'\nYou'll be doing alright with your Christmas of white\nBut I'll have a blue, blue Christmas\n\nI'll have a blue Christmas that's certain\nAnd when that blue heartache starts hurtin'\nYou'll be doing alright with your Christmas of white\nBut I'll have a blue, blue Christmas",
+      "syncedLyrics": "[00:03.78] I'll have a blue Christmas without you\n[00:13.46] I'll be so blue thinking about you\n[00:23.28] Decorations of red on a green Christmas tree\n[00:33.87] They won't mean a thing if you're not here with me\n[00:42.33] I'll have a blue Christmas that's certain\n[00:51.70] And when that blue heartache starts hurtin'\n[01:01.23] You'll be doing alright with your Christmas of white\n[01:11.91] But I'll have a blue, blue Christmas\n[01:20.72] I'll have a blue Christmas that's certain\n[01:29.84] And when that blue heartache starts hurtin'\n[01:39.35] You'll be doing alright with your Christmas of white\n[01:52.25] But I'll have a blue, blue Christmas\n[02:05.22] ",
+      "richSyncLyrics": null,
+      "trackType": null,
+      "vote": 100,
+      "contributor": "LRCLIB / HiFi Community",
+      "contributorEmail": "lyrics@hifi.org"
+    }
+  ]
+}

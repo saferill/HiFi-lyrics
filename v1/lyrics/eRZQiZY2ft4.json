@@ -1,0 +1,21 @@
+{
+  "success": true,
+  "error": null,
+  "data": [
+    {
+      "id": "eRZQiZY2ft4",
+      "videoId": "eRZQiZY2ft4",
+      "songTitle": "Silent night",
+      "artistName": "Elvis Presley",
+      "albumName": "Elvis Presley",
+      "durationSeconds": 138,
+      "plainLyric": "Silent night, holy night\nAll is calm, all is bright\n'Round yon Virgin, Mother and Child\nHoly infant so tender and mild\nSleep in heavenly peace\nSleep in heavenly peace\n\nSilent night, holy night\nShepherds quake at the sight\nGlorious strains from Heaven afar\nHeavenly hosts sing Hallelujah\nChrist the Savior is born\nChrist the Savior is born",
+      "syncedLyrics": "[00:11.29] Silent night, holy night\n[00:25.36] All is calm, all is bright\n[00:35.44] 'Round yon Virgin, Mother and Child\n[00:45.99] Holy infant so tender and mild\n[00:56.19] Sleep in heavenly peace\n[01:07.74] Sleep in heavenly peace\n[01:17.80] Silent night, holy night\n[01:28.36] Shepherds quake at the sight\n[01:39.39] Glorious strains from Heaven afar\n[01:48.97] Heavenly hosts sing Hallelujah\n[02:00.19] Christ the Savior is born\n[02:10.34] Christ the Savior is born\n[02:23.40] ",
+      "richSyncLyrics": null,
+      "trackType": null,
+      "vote": 100,
+      "contributor": "LRCLIB / HiFi Community",
+      "contributorEmail": "lyrics@hifi.org"
+    }
+  ]
+}

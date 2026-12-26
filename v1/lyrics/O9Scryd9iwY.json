@@ -1,0 +1,21 @@
+{
+  "success": true,
+  "error": null,
+  "data": [
+    {
+      "id": "O9Scryd9iwY",
+      "videoId": "O9Scryd9iwY",
+      "songTitle": "El tamborilero",
+      "artistName": "Raphael",
+      "albumName": "6.0 en concierto (En directo en el Wizink Center de Madrid, 2020)",
+      "durationSeconds": 189,
+      "plainLyric": "El camino que lleva a Belén\nBaja hasta al valle que la nieve cubrió\nLos pastorcillos quieren ver su rey\nLe traen regalos en su humilde zurrón\nRopo-pom-pón, ropo-pom-pón\n\nHa nacido en un portal de Belén\nEl Niño Dios\n\nYo quisiera poner a tus pies\nAlgún presente que... que te agrade, Señor\nMas, tú ya sabes que soy pobre, también\nY no poseo más que un viejo tambor\nRopo-pom-pón, ropo-pom-pón, pón\n\nEn tu honor, frente al portal tocaré\nCon mi tambor\n\nEl camino que lleva a Belén\nYo voy marcando con mi viejo tambor\nNada mejor hay que te pueda ofrecer\nSu ronco acento es un canto de amor\nRopo-pom-pón, ropo-pom-pón, pón\n\nCuando Dios me vio tocando ante él\nMe sonrió\nMe sonrió",
+      "syncedLyrics": "[00:18.79] El camino que lleva a Belén\n[00:26.10] Baja hasta al valle que la nieve cubrió\n[00:34.34] Los pastorcillos quieren ver su rey\n[00:42.40] Le traen regalos en su humilde zurrón\n[00:47.06] Ropo-pom-pón, ropo-pom-pón\n[00:53.59] Ha nacido en un portal de Belén\n[01:01.08] El Niño Dios\n[01:09.30] Yo quisiera poner a tus pies\n[01:17.94] Algún presente que... que te agrade, Señor\n[01:25.11] Mas, tú ya sabes que soy pobre, también\n[01:33.71] Y no poseo más que un viejo tambor\n[01:39.80] Ropo-pom-pón, ropo-pom-pón, pón\n[01:45.81] En tu honor, frente al portal tocaré\n[01:52.42] Con mi tambor\n[02:01.11] El camino que lleva a Belén\n[02:01.43] Yo voy marcando con mi viejo tambor\n[02:18.05] Nada mejor hay que te pueda ofrecer\n[02:26.40] Su ronco acento es un canto de amor\n[02:30.73] Ropo-pom-pón, ropo-pom-pón, pón\n[02:36.13] Cuando Dios me vio tocando ante él\n[02:43.46] Me sonrió\n[02:48.32] Me sonrió\n[02:52.97] ",
+      "richSyncLyrics": null,
+      "trackType": null,
+      "vote": 100,
+      "contributor": "LRCLIB / HiFi Community",
+      "contributorEmail": "lyrics@hifi.org"
+    }
+  ]
+}
