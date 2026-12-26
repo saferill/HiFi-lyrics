@@ -1,0 +1,21 @@
+{
+  "success": true,
+  "error": null,
+  "data": [
+    {
+      "id": "AHkguYh1jvc",
+      "videoId": "AHkguYh1jvc",
+      "songTitle": "O Holy Night",
+      "artistName": "Nat King Cole",
+      "albumName": "Nat King Cole",
+      "durationSeconds": 177,
+      "plainLyric": "O holy night the stars are brightly shining\nIt is the night of the dear Savior's birth\nLong lay the world in sin and error pining\nTill He appeared and the soul felt its worth\n\nThe thrill of hope the weary world rejoices\nFor yonder breaks a new and glorious morn\nFall on your knees oh, hear the angel voices\nO night divine, O night when Christ was born\n\nO night divine\nO night\nO night divine\n\nFall on your knees oh, hear the angel voices\nO night divine, O night when Christ was born\n\nO night divine\nO night\nO night divine",
+      "syncedLyrics": "[00:00.73] O holy night the stars are brightly shining\n[00:16.00] It is the night of the dear Savior's birth\n[00:25.13] Long lay the world in sin and error pining\n[00:36.80] Till He appeared and the soul felt its worth\n[00:45.02] The thrill of hope the weary world rejoices\n[00:54.03] For yonder breaks a new and glorious morn\n[01:01.34] Fall on your knees oh, hear the angel voices\n[01:16.75] O night divine, O night when Christ was born\n[01:33.81] O night divine\n[01:41.96] O night\n[01:46.48] O night divine\n[01:52.86] Fall on your knees oh, hear the angel voices\n[02:08.19] O night divine, O night when Christ was born\n[02:26.27] O night divine\n[02:34.35] O night\n[02:41.68] O night divine\n[02:50.64] ",
+      "richSyncLyrics": null,
+      "trackType": null,
+      "vote": 100,
+      "contributor": "LRCLIB / HiFi Community",
+      "contributorEmail": "lyrics@hifi.org"
+    }
+  ]
+}
