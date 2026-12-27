@@ -1,0 +1,21 @@
+{
+  "success": true,
+  "error": null,
+  "data": [
+    {
+      "id": "zbPTf3GbZ8k",
+      "videoId": "zbPTf3GbZ8k",
+      "songTitle": "Silver And Gold (From \"Rudolph The Red-Nosed Reindeer\" Soundtrack)",
+      "artistName": "Burl Ives",
+      "albumName": "Burl Ives - Christmas With Burl Ives",
+      "durationSeconds": 105,
+      "plainLyric": "Silver and gold, silver and gold\nEveryone wishes for silver and gold\nHow do you measure its worth?\nJust by the pleasure it gives here on Earth\n\nSilver and gold, silver and gold\nMean so much more when I see\nSilver and gold decorations on every Christmas tree\n\nSilver and gold, silver and gold\nEveryone wishes for silver and gold\n\nSilver and gold, silver and gold\nMean so much more when I see\nSilver and gold decorations\nOn every Christmas tree",
+      "syncedLyrics": "[00:04.59]Silver and gold, silver and gold\n[00:10.07]Everyone wishes for silver and gold\n[00:15.08]How do you measure its worth?\n[00:20.24]Just by the pleasure it gives here on Earth\n[00:29.98]Silver and gold, silver and gold\n[00:35.62]Mean so much more when I see\n[00:40.95]Silver and gold decorations on every Christmas tree\n[00:53.06]Silver and gold, silver and gold\n[00:53.06]Everyone wishes for silver and gold\n[01:11.45]Silver and gold, silver and gold\n[01:17.05]Mean so much more when I see\n[01:22.43]Silver and gold decorations\n[01:28.88]On every Christmas tree",
+      "richSyncLyrics": null,
+      "trackType": null,
+      "vote": 100,
+      "contributor": "LRCLIB / HiFi Community",
+      "contributorEmail": "lyrics@hifi.org"
+    }
+  ]
+}

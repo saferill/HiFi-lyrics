@@ -1,0 +1,21 @@
+{
+  "success": true,
+  "error": null,
+  "data": [
+    {
+      "id": "UqpHFYgWbms",
+      "videoId": "UqpHFYgWbms",
+      "songTitle": "Frente a La Chimenea",
+      "artistName": "Luis Miguel",
+      "albumName": "Navidades Luis Miguel",
+      "durationSeconds": 114,
+      "plainLyric": "Frente a la chimenea\nNos vamos a enamorar\nOyendo villancicos\nMientras comienza a nevar\n\nLuego en la Noche Buena\nAbrazados tú y yo\nVeremos las estrellas\nCompartiendo una ilusión\n\nLa ternura que hay en ti\nMe acariciará\nY al final podré vivir\nLa más bella Navidad\n\nFrente a la chimenea\nContemplándonos los dos\nHaremos la promesa\nDe nunca decir adiós, hey\n\nLa ternura que hay en ti\nMe acariciará\nYa al final podré vivir\nLa más bella Navidad\n\nFrente a la chimenea\nContemplándonos los dos\nHaremos la promesa\nDe nunca decir adiós",
+      "syncedLyrics": "[00:13.23] Frente a la chimenea\n[00:16.25] Nos vamos a enamorar\n[00:19.14] Oyendo villancicos\n[00:22.18] Mientras comienza a nevar\n[00:25.03] Luego en la Noche Buena\n[00:28.02] Abrazados tú y yo\n[00:30.84] Veremos las estrellas\n[00:33.80] Compartiendo una ilusión\n[00:36.88] La ternura que hay en ti\n[00:39.67] Me acariciará\n[00:42.62] Y al final podré vivir\n[00:45.13] La más bella Navidad\n[00:48.52] Frente a la chimenea\n[00:51.41] Contemplándonos los dos\n[00:54.39] Haremos la promesa\n[00:57.21] De nunca decir adiós, hey\n[01:11.83] La ternura que hay en ti\n[01:14.87] Me acariciará\n[01:17.76] Ya al final podré vivir\n[01:20.22] La más bella Navidad\n[01:35.32] Frente a la chimenea\n[01:38.28] Contemplándonos los dos\n[01:41.19] Haremos la promesa\n[01:44.10] De nunca decir adiós\n[01:51.13] ",
+      "richSyncLyrics": null,
+      "trackType": null,
+      "vote": 100,
+      "contributor": "LRCLIB / HiFi Community",
+      "contributorEmail": "lyrics@hifi.org"
+    }
+  ]
+}

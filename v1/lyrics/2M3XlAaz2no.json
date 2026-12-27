@@ -1,0 +1,21 @@
+{
+  "success": true,
+  "error": null,
+  "data": [
+    {
+      "id": "2M3XlAaz2no",
+      "videoId": "2M3XlAaz2no",
+      "songTitle": "I'll Be Home For Christmas (If Only In My Dreams) - Remastered 1999",
+      "artistName": "Frank Sinatra",
+      "albumName": "A Jolly Christmas From Frank Sinatra",
+      "durationSeconds": 190,
+      "plainLyric": "I'll be home for Christmas\nYou can plan on me\nPlease have snow and mistletoe\nAnd presents on the tree\n\nChristmas Eve will find me where the love light gleams\nI'll be home for Christmas if only in my dreams\n\nWon't you please have snow and mistletoe?\nAnd presents under the tree for me, for me\n\nChristmas Eve will find me where the love light gleams\nI'll be home for Christmas if only in my dream",
+      "syncedLyrics": "[00:13.45] I'll be home for Christmas\n[00:24.15] You can plan on me\n[00:35.57] Please have snow and mistletoe\n[00:46.92] And presents on the tree\n[01:00.11] Christmas Eve will find me where the love light gleams\n[01:22.71] I'll be home for Christmas if only in my dreams\n[01:45.54] Won't you please have snow and mistletoe?\n[01:56.66] And presents under the tree for me, for me\n[02:11.02] Christmas Eve will find me where the love light gleams\n[02:33.82] I'll be home for Christmas if only in my dream\n[02:58.33] ",
+      "richSyncLyrics": null,
+      "trackType": null,
+      "vote": 100,
+      "contributor": "LRCLIB / HiFi Community",
+      "contributorEmail": "lyrics@hifi.org"
+    }
+  ]
+}
