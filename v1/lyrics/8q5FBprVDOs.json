@@ -1,0 +1,21 @@
+{
+  "success": true,
+  "error": null,
+  "data": [
+    {
+      "id": "8q5FBprVDOs",
+      "videoId": "8q5FBprVDOs",
+      "songTitle": "Mi Casa Nueva",
+      "artistName": "Los Invasores de Nuevo León Oficial",
+      "albumName": "Los Invasores de Nuevo León Oficial",
+      "durationSeconds": 170,
+      "plainLyric": "Te escribí una carta y no me contestaste\nFui a buscarte, ya cambiaste dirección\nComo tengo unas cosas que reclamarte\nMe obligaste a que te cante esta canción\n\nDejé mi casa por vivir feliz contigo\nY me pagaste, como algunas pagan mal\nPor tu culpa estoy viviendo donde ahora vivo\nY a esta vida, no me puedo acostumbrar\n\nA veces lloro muy cerca de las botellas\nEspecialmente cuando me acuerdo de ti\nSi amanece, no se miran las estrellas\nY oscurece, y nunca brillan para mí\n\nUna radiola y dos amigas me acompañan\nMi casa nueva, muy distinta a las demás\nTiene un letrero de color en la vidriera\nY una cualquiera es la que ocupa tu lugar",
+      "syncedLyrics": "[00:23.72] Te escribí una carta y no me contestaste\n[00:30.53] Fui a buscarte, ya cambiaste dirección\n[00:37.81] Como tengo unas cosas que reclamarte\n[00:44.57] Me obligaste a que te cante esta canción\n[00:51.11] \n[00:53.52] Dejé mi casa por vivir feliz contigo\n[01:00.13] Y me pagaste, como algunas pagan mal\n[01:07.24] Por tu culpa estoy viviendo donde ahora vivo\n[01:14.08] Y a esta vida, no me puedo acostumbrar\n[01:20.79] \n[01:41.45] A veces lloro muy cerca de las botellas\n[01:48.19] Especialmente cuando me acuerdo de ti\n[01:54.94] Si amanece, no se miran las estrellas\n[02:01.79] Y oscurece, y nunca brillan para mí\n[02:07.95] \n[02:10.77] Una radiola y dos amigas me acompañan\n[02:17.49] Mi casa nueva, muy distinta a las demás\n[02:24.18] Tiene un letrero de color en la vidriera\n[02:30.70] Y una cualquiera es la que ocupa tu lugar\n[02:35.27] ",
+      "richSyncLyrics": null,
+      "trackType": null,
+      "vote": 100,
+      "contributor": "LRCLIB / HiFi Community",
+      "contributorEmail": "lyrics@hifi.org"
+    }
+  ]
+}
