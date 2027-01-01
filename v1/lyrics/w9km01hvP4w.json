@@ -1,0 +1,21 @@
+{
+  "success": true,
+  "error": null,
+  "data": [
+    {
+      "id": "w9km01hvP4w",
+      "videoId": "w9km01hvP4w",
+      "songTitle": "Europe - The Final Countdown",
+      "artistName": "Europe",
+      "albumName": "Europe - The Final Countdown",
+      "durationSeconds": 297,
+      "plainLyric": "Four\nThree\nTwo\nOne\n\nWe're leaving together\nBut still it's farewell\nAnd maybe we'll come back\nTo Earth, who can tell?\n\nI guess there is no one to blame\nWe're leaving ground\nWill things ever be the same again?\n\nIt's the final countdown\nThe final countdown\n\nOh-oh\nWe're heading for Venus\nAnd still we stand tall\n'Cause maybe they've seen us\nAnd welcome us all, yeah\n\nWith so many light years to go\nAnd things to be found (to be found)\nI'm sure that we'll all miss her so\n\nIt's the final countdown\nThe final countdown\nThe final countdown\nOh-oh, oh-oh-oh\n\nThe final countdown, oh-oh\nIt's the final countdown\nThe final countdown\nThe final countdown\nIt's the final countdown",
+      "syncedLyrics": "[00:49.76] Four\n[00:50.69] Three\n[00:51.64] Two\n[00:52.88] One\n[01:27.02] We're leaving together\n[01:30.76] But still it's farewell\n[01:34.77] And maybe we'll come back\n[01:39.21] To Earth, who can tell?\n[01:43.26] I guess there is no one to blame\n[01:47.55] We're leaving ground\n[01:51.53] Will things ever be the same again?\n[01:57.38] It's the final countdown\n[02:06.04] The final countdown\n[02:14.40] Oh-oh\n[02:16.13] We're heading for Venus\n[02:20.14] And still we stand tall\n[02:24.09] 'Cause maybe they've seen us\n[02:28.46] And welcome us all, yeah\n[02:32.14] With so many light years to go\n[02:36.44] And things to be found (to be found)\n[02:40.49] I'm sure that we'll all miss her so\n[02:46.36] It's the final countdown\n[02:54.56] The final countdown\n[03:02.97] The final countdown\n[03:08.43] Oh-oh, oh-oh-oh\n[04:04.02] The final countdown, oh-oh\n[04:11.92] It's the final countdown\n[04:20.24] The final countdown\n[04:28.57] The final countdown\n[04:36.22] It's the final countdown\n[05:10.13] ",
+      "richSyncLyrics": null,
+      "trackType": null,
+      "vote": 100,
+      "contributor": "LRCLIB / HiFi Community",
+      "contributorEmail": "lyrics@hifi.org"
+    }
+  ]
+}
